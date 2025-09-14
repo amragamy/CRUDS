@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Css/all.min.css">
+    <link rel="stylesheet" href="Css/bootstrap.min.css">
+    <link rel="stylesheet" href="Css/style.css">
+    <link rel="stylesheet" href="Css/media.css">
+</head>
+<body class="bg-light">
+
+
+    <!-- Inputs -->
+    <div class="my_input position-relative">
+        <div class="under-layer h-100 text-white"></div>
+        <div class="upper-line position-absolute"></div>
+        <div class="inputs text-white position-absolute p-4 rounded-4 overflow-hidden">
+            <label for="productName">Product Name</label>
+            <input type="text" id="productName" class="form-control mb-3 " placeholder=""/>
+            <label for="productPrice">Product Price</label>
+            <input type="number" id="productPrice" class="form-control mb-3"/>
+            <label for="productCategory">Product Category</label>
+            <input type="text" id="productCategory" class="form-control mb-3 "/>
+            <label for="productDesc">Product Description</label>
+            <textarea
+              type="text"
+              id="productDesc"
+              class="form-control mb-3 "
+            ></textarea>
+            <button id="add" onclick="addProduct()" class="btn btn-outline-danger">
+              Add Product
+            </button>
+            <button id ="update" onclick="updateProduct()" class="btn btn btn-outline-light disabled ms-2">
+              Update Product
+            </button>
+        </div>
+
+        <div class="image">
+          <img src="image/image.png" alt="" class="w-100">
+        </div>
+
+        <div class="arrow-down">
+
+        </div>
+    </div> 
+    
+    
+    <!-- all-products -->
+    <div class="all-products py-4">
+      <div class="container pt-4">
+        <div class="row">
+          <div class="search mx-auto pb-4">
+            <h2 class="text-center text-uppercase m-3">ALL Products</h2>
+            <div class="search-input gb-light position-relative shadow rounded-3">
+              <i class="fa-solid fa-magnifying-glass text-dark position-absolute"></i>
+              <input type="search" class="form-control" placeholder="search..." oninput="searchProduct(this.value)">
+            </div>
+          </div>
+          <div class="table-parent mx-auto my-3">
+            <!-- For others -->
+            <table class="table1 text-center table table-bordered shadow w-100">
+              <thead class="table-dark">
+              <th>Product Name</th>
+              <th>Product Price</th>
+              <th>Product Category</th>
+              <th>Product Description</th>
+              <th>Update</th>
+              <th>Delete</th>
+              </thead>
+              <tbody id="tableBody1"></tbody>
+            </table>
+            <!-- For Mobile -->
+            <table class="table2 text-center table table-bordered shadow">
+              <thead class="table-dark">
+              <th>Product Name</th>
+              <th>Product Price</th>
+              <th>Product Category</th>
+              </thead>
+              <tbody id="tableBody2"></tbody>
+            </table>
+            <table class="table3 text-center table table-bordered shadow w-50">
+              <thead class="table-dark">
+              <th>Description</th>
+              <th>Update</th>
+              <th>Delete</th>
+              </thead>
+              <tbody id="tableBody3"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="Js/main.js"></script>
+    <script src="Js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

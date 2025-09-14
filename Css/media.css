@@ -1,0 +1,77 @@
+@media (min-width: 1024px) and (max-width: 1281px){
+    .my_input{
+        height:90vh;
+    }
+}
+@media (max-width: 1281px){
+    .image{
+        width: 35%;
+        top: 24%; 
+    }
+}
+@media (max-width: 1025px){
+    
+    .my_input{
+        height:80vh;
+    }
+
+    .inputs{
+        width: 50%;
+        left: 6%;
+    }
+
+    .image{
+        width: 35%;
+        right: 5%;
+        top: 24%; 
+    }
+
+    .search .search-input i{
+        left: 0.7%;
+    }
+}
+@media (max-width: 821px){
+    .image{
+        top: 27%; 
+    }
+}
+@media (max-width: 576px){
+    .inputs{
+        width: 90%;
+        left: 5%;
+    }
+
+    .image{
+        width: 50%;
+        top: 80%;
+    }
+
+    .upper-line{
+        width: 80%;
+    }
+
+    .search .search-input i{
+        left: 1.8%;
+    }
+    
+    .table1{
+        display: none;
+    }
+    .table2,.table3{
+        display: block;
+    }
+}
+@media (max-width: 376px){
+    .image{
+        display: none;
+    } 
+}
+@media (min-width: 540px) and (max-width: 541px){
+    .image{
+        display: none;
+    } 
+
+    .search .search-input i{
+        left: 1.2%;
+    }
+}

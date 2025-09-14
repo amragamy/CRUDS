@@ -1,0 +1,87 @@
+*{
+    box-sizing: border-box;
+}
+body{
+  margin:0px;
+  padding: 0px;
+}
+/* Inputs */
+.my_input{
+  height:80vh;
+}
+.upper-line{
+  width: 75%;
+  height: 1px;
+  background-color: #e2dbdb;
+  top:10%;
+  left: 11%;
+  position: relative;
+}
+.upper-line::before, .upper-line::after{
+  content: "";
+  width: 20px;
+  height: 20px;
+  background-color:#6C66F1;
+  position: absolute;
+}
+.upper-line::before{
+  top: -10px;
+  left:0;
+}
+.upper-line::after{
+  top: -10px;
+  right:0;
+}
+.under-layer{
+  background-color: #1E202D;
+  width: 35%;
+}
+.inputs{
+  background-color: #3F3D55;
+  width: 35%;
+  top: 15%;
+  left: 11%; 
+  position: relative;
+}
+.inputs::before{
+  content: "";
+  width: 8px;
+  height: 100%;
+  background-color: #6C66F1;
+  position: absolute;
+  top:0;
+  left:0;
+}
+.inputs input, .inputs input:focus{
+  border:none !important;
+  border-bottom: 2px solid #d0caca !important;
+  border-radius: 0px !important;
+  background-color: #252637;
+  color: #FFF;
+}
+textarea{
+  resize: none;
+}
+
+.image{
+  position: absolute;
+  width: 40%;
+  position: absolute;
+  right: 11%;
+  top: 15%;
+}
+
+/* all-products */
+.table2,.table3{
+  display: none;
+}
+.search, .table-parent{
+  width: 85% !important;
+}
+.search .search-input input{
+  text-indent: 17px;
+}
+.search .search-input i{
+  top: 30%;
+  left: 0.4%;
+}
